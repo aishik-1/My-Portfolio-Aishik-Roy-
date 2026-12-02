@@ -39,7 +39,7 @@ a {
   margin: auto;
 }
 
-/* Header & Navigation */
+
 .header {
   position: sticky;
   top: 0;
@@ -139,7 +139,7 @@ h1, h2, h3, p {
   margin-top: 0;
 }
 
-/* Hero */
+
 .hero {
   min-height: 575px;
   display: grid;
@@ -240,7 +240,7 @@ h1 span {
   margin: 12px 0 0;
 }
 
-/* About */
+
 .two-column {
   display: grid;
   grid-template-columns: 0.8fr 1.2fr;
@@ -260,7 +260,7 @@ h1 span {
   font-size: 13px;
 }
 
-/* Education */
+
 .timeline {
   border-top: 1px solid var(--line);
 }
@@ -296,7 +296,7 @@ h1 span {
   opacity: 0.85;
 }
 
-/* Skills */
+
 .skills-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -349,7 +349,7 @@ h1 span {
   color: var(--muted);
 }
 
-/* Projects */
+
 .project-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -437,7 +437,7 @@ h1 span {
   margin-top: 23px;
 }
 
-/* Interests */
+
 .interest-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -467,7 +467,7 @@ h1 span {
   margin: 0;
 }
 
-/* Achievements */
+
 .achievement-card {
   display: grid;
   grid-template-columns: 45px 1fr;
@@ -498,7 +498,7 @@ h1 span {
   max-width: 720px;
 }
 
-/* Contact */
+
 .contact-layout {
   display: grid;
   grid-template-columns: 0.8fr 1.2fr;
@@ -570,7 +570,7 @@ h1 span {
   color: #527b61;
 }
 
-/* Footer */
+
 .footer {
   min-height: 75px;
   border-top: 1px solid var(--line);
@@ -595,7 +595,7 @@ h1 span {
   color: var(--umber);
 }
 
-/* Responsive */
+
 @media (max-width: 850px) {
   .nav-links {
     gap: 10px;
