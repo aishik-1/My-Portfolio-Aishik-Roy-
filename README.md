@@ -1,6 +1,11 @@
 # Aishik Roy — Personal Portfolio - https://aishik-1.github.io/My-Portfolio-Aishik-Roy-/
 
-
+<div align="center">
+  <img src="https://github.com/aishik-1/My-Portfolio-Aishik-Roy-/blob/main/portfolio.png" 
+       alt="Aishik Roy" 
+       width="200"
+       style="border-radius: 50%;">
+</div>
 
 
 
